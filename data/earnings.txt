@@ -1,0 +1,13 @@
+# This is a comment, the tracker should skip this!
+Website-Redesign, 5000
+API-Fix, 1200
+Database-Setup, ERROR_NO_PAYMENT
+Bug-Hunt, 800
+Mobile-App-Dev, 3500
+Security-Audit, 4000
+Legacy-Code-Cleanup, BROKEN
+Cloud-Migration, 6000
+Documentation-Update, 200
+UI-Design-Refresh, 1500
+Data-Entry-Task, NOT_A_NUMBER
+Server-Maintenance, 900
